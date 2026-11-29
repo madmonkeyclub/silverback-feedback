@@ -1,0 +1,15 @@
+name: Idea
+description: Something Silverback should do, or do differently.
+title: "Idea: "
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: "This tracker is public: never include your code, your issues, or anything about how your product works."
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you'd like Silverback to do, and what it would save you.
+    validations:
+      required: true

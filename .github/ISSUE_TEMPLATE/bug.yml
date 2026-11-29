@@ -1,0 +1,30 @@
+name: Bug report
+description: Something Silverback did wrong, or a run that failed on its side.
+title: "Bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "This tracker is public. We ask for what happened and the run's ID: never your code, your issues, or anything about how your product works. Remove anything private before you submit."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected, and what Silverback did instead.
+    validations:
+      required: true
+  - type: input
+    id: run
+    attributes:
+      label: Run ID
+      description: From the failure comment, if there was one.
+  - type: input
+    id: version
+    attributes:
+      label: Silverback version
+  - type: textarea
+    id: error
+    attributes:
+      label: Error
+      description: The error from the failure comment, with anything private removed.
+      render: text

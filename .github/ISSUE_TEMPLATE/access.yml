@@ -1,0 +1,27 @@
+name: Request access
+description: Ask to join Silverback's pilot. Each request is read and approved by hand.
+title: "Access: "
+labels: [access-request]
+body:
+  - type: markdown
+    attributes:
+      value: "There's no immediate access. Once your request is approved, we add your account to the pilot and reply here with the next step."
+  - type: input
+    id: account
+    attributes:
+      label: GitHub account
+      description: The user or organisation whose repos Silverback would work on.
+    validations:
+      required: true
+  - type: textarea
+    id: building
+    attributes:
+      label: What you'd use it for
+      description: One or two lines. Never your code or anything private.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: How the pilot works
+      options:
+        - label: "I understand: runs bill my own Anthropic API key, up to a monthly cap I choose. Silverback runs on Mad Monkey Club's worker, which clones only the repos I install it on, and changes them only through pull requests. Mad Monkey Club sees each run's logs, cost and outcome, to make Silverback better."
+          required: true
