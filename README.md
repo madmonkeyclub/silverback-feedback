@@ -1,6 +1,6 @@
 # Silverback feedback
 
-Where anyone using [Silverback](https://madmonkey.club/silverback/) reports a bug, suggests an idea, or asks to join the pilot. Silverback's code is private; this tracker is public.
+Where anyone using [Silverback](https://silverback.bot/) reports a bug, suggests an idea, or asks to join the pilot. Silverback's code is private; this tracker is public.
 
 - **Report a bug:** [New bug report](../../issues/new?template=bug.yml). A failed run's comment has a link that fills this in for you.
 - **Suggest an idea:** [New idea](../../issues/new?template=idea.yml).
